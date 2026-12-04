@@ -1,0 +1,96 @@
+.prototype {
+  --prototype-width: 480px;
+  max-width: var(--prototype-width);
+  margin-inline: auto;
+  padding-bottom: calc(3.5rem + env(safe-area-inset-bottom));
+}
+
+#hotel, #matrix {
+  scroll-margin-top: var(--default-header-height, 4.875rem);
+}
+
+#hotel {
+  row-gap: 20px;
+}
+
+#hotel > #about {
+  margin-block-start: 0;
+}
+
+#hotel > #matrix {
+  margin-inline: -.5em;
+  padding-block-start: 0;
+}
+
+#matrix .MatrixResultsHotel-module__s6Rucq__searchResultsMobile {
+  margin-block-end: 0;
+}
+
+#reviews {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  scroll-margin-top: 5.375rem;
+}
+
+#reviews > .Rating-module__-KyTqa__container {
+  padding: 8px;
+}
+
+#reviews .Rating-module__-KyTqa__ratingsList {
+  font-size: 14px;
+}
+
+#reviews > .MobileHotelReviews-module__WrmKLW__reviews > button > span {
+  font-size: 14px;
+}
+
+#reviews .MobileHotelReviews-module__WrmKLW__summarySlide {
+  flex: 0 0 200px;
+  min-width: 0;
+}
+
+#about > h2,
+#matrix-title,
+#reviews > a > h2,
+#hotel-faq-title,
+#hotel > .NewHotelsRelink-module__0kVeHa__container > .NewHotelsRelink-module__0kVeHa__headerMobile {
+  font-size: 22px;
+  line-height: 26px;
+}
+
+#hotel-faq-title {
+  margin-bottom: .625rem;
+}
+
+#hotel .RatingHeader-module__OkRPSW__ratingText {
+  font-size: 18px;
+  line-height: 22px;
+}
+
+.HotelGalleryCashback-module__FqOrSq__cashbackWrapper .Cashback-module__kly7hW__cashbackLabel,
+.HotelGalleryCashback-module__FqOrSq__cashbackWrapper .Cashback-module__kly7hW__cashBackContainer > .Cashback-module__kly7hW__container > b {
+  font-size: 14px;
+}
+
+#matrix .MobileOffersHeader-module__WLEnPa__subtitle,
+#matrix .MobileOffersHeader-module__WLEnPa__subtitle .HotelMatrixTimer-module__fI22EW__timerTextSmall {
+  font-size: 14px;
+  line-height: 16px;
+}
+
+#hotel > [class*="__floatingPanel"] {
+  position: fixed;
+  inset-inline: 0;
+  bottom: env(safe-area-inset-bottom);
+  width: min(calc(100% - 1em), calc(var(--prototype-width) - 1em));
+  margin-inline: auto;
+}
+
+#hotel-header[hidden], #matrix-header[hidden] {
+  display: none;
+}
+
+.swiper img {
+  user-select: none;
+}
