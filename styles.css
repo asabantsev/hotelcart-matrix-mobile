@@ -27,7 +27,8 @@
 }
 
 #show-more-rooms {
-  width: 100%;
+  align-self: stretch;
+  font-weight: 700;
 }
 
 #room-results > [hidden] {
