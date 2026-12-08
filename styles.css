@@ -26,6 +26,14 @@
   margin-block-end: 0;
 }
 
+#show-more-rooms {
+  width: 100%;
+}
+
+#room-results > [hidden] {
+  display: none;
+}
+
 #reviews {
   display: flex;
   flex-direction: column;

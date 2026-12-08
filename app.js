@@ -4,6 +4,16 @@ const hotel = document.getElementById('hotel');
 const hotelHeader = document.getElementById('hotel-header');
 const matrixHeader = document.getElementById('matrix-header');
 const tourPanel = hotel.querySelector('[class*="__floatingPanel"]');
+const showMoreRooms = document.getElementById('show-more-rooms');
+
+showMoreRooms.addEventListener('click', () => {
+  const remainingRooms = document.querySelectorAll('#room-results > article[hidden]');
+  for (const room of remainingRooms) room.hidden = false;
+  showMoreRooms.hidden = true;
+  remainingRooms[0].tabIndex = -1;
+  remainingRooms[0].focus({ preventScroll: true });
+  updateViewport();
+});
 
 function updateViewport() {
   const bounds = matrix.getBoundingClientRect();
