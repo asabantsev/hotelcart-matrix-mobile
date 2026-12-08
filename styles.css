@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "ONY One Medium";
+  src: url("source-assets/500b77fdb07185d3760f.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+}
+
 .prototype {
   --prototype-width: 480px;
   max-width: var(--prototype-width);
@@ -28,7 +36,9 @@
 
 #show-more-rooms {
   align-self: stretch;
+  font-family: "ONY One Medium", ONYOneFont, Helvetica, sans-serif;
   font-weight: 500;
+  font-synthesis: none;
 }
 
 #room-results > [hidden] {
